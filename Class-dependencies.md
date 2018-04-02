@@ -1,5 +1,5 @@
 ### Content
-- [1. Core](#1-core)
+- [1. Core (from grayBoxes)](#1-core-from-grayboxes)
   - [1.1. Models](#11-models)
   - [1.2. Operations](#12-operations)
 - [2. Properties and matter](#2-properties-and-matter)
@@ -8,7 +8,7 @@
   - [2.3. Class Matter](#23-class-matter)
 ***
 
-### 1. Core
+### 1. Core (from grayBoxes)
 
 An overwiew of the core class dependency is given in [Figure 1](#figure-1--class-dependency). All modules contain test code.
 
