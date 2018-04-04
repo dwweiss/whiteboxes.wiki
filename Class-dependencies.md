@@ -10,7 +10,7 @@
 
 ### 1. Core (from grayBoxes)
 
-An overwiew of the core class dependency is given in [Figure 1](#figure-1--class-dependency). All modules contain test code.
+An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-dependency). All modules contain test code.
 
 - Module _plotArrays_ in the _grayboxes_ main path is only required for executing the examples implemented in the test part of the modules. 
 
@@ -78,7 +78,9 @@ An overwiew of the core class dependency is given in [Figure 1](#figure-1--class
 
 ###### Figure 2 : Class dependency
 
-<br>
+***
+
+<div align="right"><a href="Home">Home</a></div> 
 
 ### 2 Properties and matter
 
@@ -96,7 +98,7 @@ Defines a parameter with:
 - sampling rate,
 - rate-of-change (d(Parameter)/dt)
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div> 
+<br>
 
 #### 2.2 Class Property
 
@@ -109,8 +111,7 @@ Property value as function of temperature, pressure etc.
             self.T = Parameter(identifier='T', unit='K', absolute=True)
             self.p = Parameter(identifier='p', unit='Pa', absolute=True)
 
-
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+<br>
 
 #### 2.3 Class Matter 
 
@@ -153,4 +154,4 @@ Property value as function of temperature, pressure etc.
 ###### Figure 3 : Class dependency
 
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+<div align="right"><a href="Home">Home</a></div>
