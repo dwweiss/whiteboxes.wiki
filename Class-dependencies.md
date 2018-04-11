@@ -8,7 +8,7 @@
   - [2.3. Class Matter](#23-class-matter)
 ***
 
-### 1. Core (from grayBoxes)
+### 1. Core (from [grayBoxes](/dwweiss/grayboxes/wiki))
 
 An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-dependency). All modules contain test code.
 
