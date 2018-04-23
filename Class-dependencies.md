@@ -22,31 +22,38 @@ An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-d
 
 #### 1.1. Models
 
-    Models: (Theoretical, Empirical, Hybrid)
+    Models:
     --------------------------------------------------------------------------
-              Base
-                ^
-                |
-              Loop
-                ^
-                |
-              Move   <==aggregation== xyz
-                ^
-                |
-              Model
-              ^   ^
-              |   |
-    -----------   ---------
-    Theoretical   Empirical  <==aggregation== Neural
-    -----------   ---------
-                                                              .
-                                                              .
-              Model
-                ^
-                |
-             ======                     -----------  ---------
-             Hybrid   <==aggregation==  Theoretical, Empirical
-             ======                     -----------  ---------
+
+             Base
+               ^
+               |
+             Loop
+               ^
+               |
+             Move   <==aggregation== xyz
+
+
+
+
+             Base
+               ^
+               |
+             Model
+               ^
+               |
+      +--------+----------+----------+-----------+
+      |        |          |          |           |
+    -----  ---------      |          |         -----
+    White  LightGray      |          |         Black   <==aggregation=== Neural
+    -----  ---------      |          |         -----
+                          |       --------
+                          |       DarkGray   <==aggregation=== Black
+                          |       --------
+                      ----------
+                      MediumGray   <==aggregation=== Black
+                      ----------
+
 ###### Figure 1 : Class dependency 
 
 <br>
