@@ -64,9 +64,9 @@ An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-d
     --------------------------------------------------------------------------
               Base
                 ^
-                |                       -----------  ---------  ======
-             Forward  <==aggregation==  Theoretical, Empirical, Hybrid
-              ^   ^                     -----------  ---------  ======
+                |                       
+             Forward <==aggregation== White, LightGr, MediumGr, DarkGr, Black
+              ^   ^                     
               |   |
     Sensitivity   Optimum
                      ^
