@@ -9,7 +9,7 @@ Derivation of subsets of white box models for hybrid modelling
 
 ### Abstract
 
-coloredLids extends the [_grayBoxes_](/dwweiss/grayBoxes/wiki) project by deriving objects from the _grayboxes.Model_ class. That class is merely an interface to an empty white box model. It defines the contract between the gray box and subsets of the white boxes model. The lid color of the subsets in [Fig. 1](#figure-1-gray-box-model-comprising-a-black-box-and-white-box-subsets) indicates functionality for simulating heat transfer, fluid flow, mass transfer and structural mechanics.
+coloredLids extends the [_grayBoxes_](/dwweiss/grayBoxes/wiki) project by deriving objects from the _grayboxes.Model_ class. That class is merely an interface to an empty white box model. It defines the contract between the gray box and subsets of the white box models. The lid color of the subsets in [Fig. 1](#figure-1-gray-box-model-comprising-a-black-box-and-white-box-subsets) indicates functionality for simulating heat transfer, fluid flow, mass transfer and structural mechanics.
 
 
 <br>
