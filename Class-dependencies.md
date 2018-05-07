@@ -142,9 +142,9 @@ Property value as function of temperature, pressure etc.
                 ^
                 |
              ======
-             Matter  <==aggregation== [Air, Copper, Diesel, ..., Water]
+             Matter  <==composition== [Air, Copper, Diesel, ..., Water]
              ======                    (all children of: Metal, NonMetal, 
-                                        Liquid, Gas and Mixture) 
+                                       Liquid, Gas and Mixture) 
 
 ###### Figure 3 : Class dependency
 
