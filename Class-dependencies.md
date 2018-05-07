@@ -1,5 +1,5 @@
 ### Content
-- [1. Core (from grayBoxes)](#1-core-from-grayboxes)
+- [1. Core (from _grayBoxes_)](#1-core-from-grayboxes)
   - [1.1. Models](#11-models)
   - [1.2. Operations](#12-operations)
 - [2. Properties and matter](#2-properties-and-matter)
@@ -116,7 +116,7 @@ Property value as function of temperature, pressure etc.
                                Parameter
                                    ^
                                    |
-                                Property  <==aggregation=== Parameter
+                                Property  <==composition== Parameter
                                    ^
                                    |
                               GenericMatter
