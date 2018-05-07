@@ -45,13 +45,13 @@ An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-d
       +--------+----------+----------+-----------+
       |        |          |          |           |
     -----  ---------      |          |         -----
-    White  LightGray      |          |         Black   <==aggregation=== Neural
+    White  LightGray      |          |         Black   <==composition== Neural
     -----  ---------      |          |         -----
                           |       --------
-                          |       DarkGray   <==aggregation=== Black
+                          |       DarkGray   <==composition== Black
                           |       --------
                       ----------
-                      MediumGray   <==aggregation=== Black
+                      MediumGray   <==composition== Black
                       ----------
 
 ###### Figure 1 : Class dependency 
@@ -65,23 +65,13 @@ An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-d
               Base
                 ^
                 |                       
-             Forward <==aggregation== White, LightGr, MediumGr, DarkGr, Black
-              ^   ^                     
+             Forward <==aggregation== White, LightGray, MediumGray, 
+              ^   ^                                     DarkGray, Black
               |   |
     Sensitivity   Optimum
                      ^
                      |
                   Inverse
-
-
-    Convenience class:
-    --------------------------------------------------------------------------
-              Base
-                ^
-                |
-            =========
-            Operation  <==aggregation== Forward, Sensitivity, Optimum, Inverse
-            =========
 
 ###### Figure 2 : Class dependency
 
