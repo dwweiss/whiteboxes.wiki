@@ -29,7 +29,7 @@ An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-d
              Loop
                ^
                |
-             Move   <==aggregation== xyz
+             Move   <==composition== xyz
 
 
 
