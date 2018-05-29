@@ -1,5 +1,5 @@
 <img src="/dwweiss/coloredlids/blob/master/doc/logo/logo.png"
-alt="IMAGE ALT TEXT HERE" width="80" height="50" border="10" />
+alt="IMAGE ALT TEXT HERE" width="50" height="50" border="10" />
 <em><b><font size="30"></font></b></em>
 &nbsp;  &nbsp; <em><b><font size="20"> coloredLids </font></b></em>
 
