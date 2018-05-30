@@ -120,19 +120,18 @@ Property value as function of temperature, pressure etc.
                                    ^
                                    |
                               GenericMatter
-                               ^         ^
-                               |         |
-                             Solid     Fluid
-                             ^   ^     ^   ^
-                             |   |     |   |
-      -----------------------    |     |   |
-     |                -----------      |    -------------------------
-     |              |                  |                |            |         
-    Metal          NonMetal           Liquid           Gas          Mixture
-     ^              ^                  ^                ^            ^
-     |- Copper      |- R4_230NA        |- Water         |-Air        |
-     |- AISI304     :                  |- Diesel        :            :
-     :              :                  :                :            :
+                              ^  ^  ^  ^  ^
+                              |  |  |  |  |
+                              |  |  |  |  |
+       -----------------------   |  |  |
+      |               -----------   |   -----------------
+      |               |             |           |        |         
+    FerrousMetal    NonMetal       Liquids     Gases    Mixtures
+    NonFerrousMetal  ^              ^           ^        ^
+      ^               |             |           |        |
+      |- Copper       |- R4_230NA   |- Water    |-Air    |
+      |- AISI304      :             |- Diesel   :        :
+      :               :             :           :        :
        
 
     Convenience class:
@@ -143,7 +142,8 @@ Property value as function of temperature, pressure etc.
                 |
              ======
              Matter  <==composition== [Air, Copper, Diesel, ..., Water]
-             ======                    (all children of: Metal, NonMetal, 
+             ======                    (all children of: FerrousMetal, 
+                                       NonFerrousMetal, NonMetal, 
                                        Liquid, Gas and Mixture) 
 
 ###### Figure 3 : Class dependency
