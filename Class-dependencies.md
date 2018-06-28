@@ -10,9 +10,9 @@
 
 ### 1 Core (from [grayboxes](/dwweiss/grayboxes/wiki))
 
-An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-dependency). All modules contain test code.
+An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-dependency). All modules contain example code.
 
-- Module _plotArrays_ in the _grayboxes_ main path is only required for executing the examples implemented in the test part of the modules. 
+- Module _plotarrays_ in the _grayboxes_ main path is only required for executing the examples implemented in the test part of the modules. 
 
 - The functionality for parallel execution of method _Model.predict()_ is isolated in module _parallel_. 
 
