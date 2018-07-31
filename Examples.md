@@ -1,18 +1,14 @@
 ### Content
 
-- [PW. Transient heat transfer in pipe wall](#pw-transient-heat-transfer-in-pipe-wall)
-- [](#)
-- [](#)
+- [Transient heat transfer in pipe wall](#transient-heat-transfer-in-pipe-wall)
 
 ***
 
 <!-- ==================================================================================== -->
 
-## PW. Transient heat transfer in pipe wall
+## Transient heat transfer in pipe wall
 
-#### Short
-
-Demonstrates 
+This example demonstrates the 
 1. Use of the grayboxes.base._Base_ class
 2. Discretisation of a 1D transient heat conduction problem with Robin boundary conditions without heat source.
 
