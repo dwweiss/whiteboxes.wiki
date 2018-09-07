@@ -14,7 +14,7 @@ This example demonstrates the
 
 #### Problem
 
-A liquid with initial temperature _T_<sub>in,0</sub> = _T_<sub>out</sub> flows trough a pipe with initial wall temperature _T_<sub>wal,0</sub> = _T_<sub>out</sub>. The liquid temperature jumps from _T_(_x_<sub>in</sub>, _t_ = 0) = _T_<sub>out</sub> to T(_x_<sub>in</sub>, _t_ > 0) = _T_<sub>in</sub>. The transient response of the wall temperature is measured with a thermocouple on the outer wall surface. Wanted is an estimate of the time when the difference between outer surface temperature _T_<sub>wal,out</sub> and liquid temperature _T_<sub>in</sub> is less a given limit. 
+A liquid with initial temperature _T_<sub>in,0</sub>&nbsp;=&nbsp;_T_<sub>out</sub> flows trough a pipe with initial wall temperature _T_<sub>wal,0</sub>&nbsp;=&nbsp;_T_<sub>out</sub>. The liquid temperature jumps from _T_(_x_<sub>in</sub>, _t_ = 0)&nbsp;=&nbsp;_T_<sub>out</sub> to T(_x_<sub>in</sub>, _t_ > 0) = _T_<sub>in</sub>. The transient response of the wall temperature is measured with a thermocouple on the outer wall surface. Wanted is an estimate of the time when the difference between outer surface temperature _T_<sub>wal,out</sub> and liquid temperature _T_<sub>in</sub> is less a given limit. 
 
 #### Modeling
 
@@ -109,5 +109,7 @@ The parameter settings are given in [example_heat_pipe1d.py](https://github.com/
 
 #### Conclusion
 
-- 
+- _h_-convergence is achieved at _N_ = 256
+- After 2.08 s the temperature within the wall is equalized  
+
 
