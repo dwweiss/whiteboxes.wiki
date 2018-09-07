@@ -10,7 +10,7 @@
 
 This example demonstrates the 
 1. Use of the grayboxes.base._Base_ class
-2. Discretisation of a 1D transient heat conduction problem with Robin boundary conditions without heat source.
+2. Discretization of a 1D transient heat conduction problem with Robin boundary conditions without a heat source.
 
 #### Problem
 
@@ -97,7 +97,7 @@ At outer surface:
 
 #### Analysis
 
-The parameter settings are given in [example_heat_pipe1d.py](https://github.com/dwweiss/coloredlids/edit/master/coloredlids/heat/example_heat_pipe1d.py#L207).
+The parameter settings are given in [example_heat_pipe1d.py](https://github.com/dwweiss/coloredlids/edit/master/coloredlids/heat/example_heat_pipe1d.py#L175).
 
 ![](/dwweiss/coloredlids/blob/master/coloredlids/heat/effectOfSpaceStepSizeOnResponseTime.png)
 
