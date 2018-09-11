@@ -9,9 +9,9 @@ Models of heat transfer, fluid flow and structural mechanics
 
 ### Abstract
 
-This package extends the [_grayboxes_](https://github.com/dwweiss/grayBoxes/wiki) package by providing theoretical submodels _**f**(x)_. Complexer functions _**f**(x)_ are often implemented as a tree of white box objects derived from the _grayboxes.BoxModel_ class.  The instance of [_BoxModel_](/dwweiss/grayBoxes/wiki/6.-Operations-on-model#62-box-models) at the tree root defines the contract between empirical and theoretical submodels.
+This package extends the [_grayboxes_](https://github.com/dwweiss/grayBoxes/wiki) package by providing theoretical submodels _**f**(x)_. Complexer functions _**f**(x)_ are often implemented as a tree of theoretical submodels. Usually an instance of class _Base_, _Loop_ or _Move_ represents the root of this tree.
 
-The lid color of the white box submodels in [Fig. 1](#figure-1-gray-box-model) indicates functionality of theoretical models for simulating  <font color="red">heat transfer</font>, <font color="blue">fluid flow</font>, <font color="green">mass transfer</font> and <font color="yellow">structural mechanics</font>.
+The lid color of the submodels in [Fig. 1](#figure-1-gray-box-model) indicates the functionality of theoretical models for simulating  <font color="red">heat transfer</font>, <font color="blue">fluid flow</font>, <font color="green">mass transfer</font> and <font color="yellow">structural mechanics</font>.
 
 <br>
 
