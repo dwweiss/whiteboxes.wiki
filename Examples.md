@@ -26,16 +26,16 @@ From the conservation of energy follows:
 
 At inner surface:
 
-                q_dot_in = alpha_in * (T_in - T_wal_in)
-                q_dot_in = -lambda_wal * dT/dx_in
-                dT/dx_in ~ (T[1] - T[0]) / (X[1] - X[0])
+            q_dot_in = alpha_in * (T_in - T_wal_in)
+            q_dot_in = -lambda_wal * dT/dx_in
+            dT/dx_in ~ (T[1] - T[0]) / (X[1] - X[0])
 
 At outer surface:
 
-                q_dot_out = alpha_out * (T_out - T_wal_out)
-                q_dot_out = lambda_wal * dT/dx_out
-                dT/dx_out ~ (T[-1] - T[-2]) / (X[-1] - X[-2])
-                ([-1] is index of last element and [-2] of second last one)
+            q_dot_out = alpha_out * (T_out - T_wal_out)
+            q_dot_out = lambda_wal * dT/dx_out
+            dT/dx_out ~ (T[-1] - T[-2]) / (X[-1] - X[-2])
+            ([-1] is index of last element and [-2] of second last one)
 
 
            flowing
