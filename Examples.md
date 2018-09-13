@@ -102,11 +102,13 @@ The parameter settings are given in [example_heat_pipe1d.py](https://github.com/
 
 ![](/dwweiss/coloredlids/blob/master/coloredlids/heat/effectOfSpaceStepSizeOnResponseTime.png)
 
-###### Figure PW1: 
+###### Figure PW.1: Effect of space grid size on time response
+
+<br>
 
 ![](/dwweiss/coloredlids/blob/master/coloredlids/heat/transientTemperatureTin100Tout20v10alphaOut5DT0.1Nx512.png)
 
-###### Figure PW2: Transient temperature (&alpha;<sub>out</sub>=5 W/(m<sub>2</sub>K, _N_,sub>x</sub>=512) 
+###### Figure PW.2: Transient temperature (&alpha;<sub>out</sub>=5 W/(m<sub>2</sub>K, _N_,sub>x</sub>=512) 
 
 #### Conclusion
 
