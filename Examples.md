@@ -10,11 +10,12 @@
 
 This example demonstrates the 
 1. Use of the grayboxes.base._Base_ class
-2. Discretization of a 1D transient heat conduction problem with Robin boundary conditions without a heat source.
+2. Discretization of a 1D transient heat conduction problem with Robin boundary conditions without a heat source
+3. Finding the minimum number of grid points ensuring grid-independence of the numerical solution
 
 #### Problem
 
-A liquid with initial temperature _T_<sub>in,0</sub>&nbsp;=&nbsp;_T_<sub>out</sub> flows trough a pipe with initial wall temperature _T_<sub>wal,0</sub>&nbsp;=&nbsp;_T_<sub>out</sub>. The liquid temperature jumps from _T_(_x_<sub>in</sub>, _t_ = 0)&nbsp;=&nbsp;_T_<sub>out</sub> to T(_x_<sub>in</sub>, _t_ > 0) = _T_<sub>in</sub>. The transient response of the wall temperature is measured with a thermocouple on the outer wall surface. Wanted is an estimate of the time when the difference between outer surface temperature _T_<sub>wal,out</sub> and liquid temperature _T_<sub>in</sub> is less a given limit. 
+A liquid with initial temperature _T_<sub>in,0</sub>&nbsp;=&nbsp;_T_<sub>out</sub> flows trough a pipe with initial wall temperature _T_<sub>wal,0</sub>&nbsp;=&nbsp;_T_<sub>out</sub> . The liquid temperature jumps from _T_(_x_<sub>in</sub> , _t_ = 0)&nbsp;=&nbsp;_T_<sub>out</sub> to T(_x_<sub>in</sub> , _t_ > 0) = _T_<sub>in</sub> . The transient response of the wall temperature is measured with a thermocouple on the outer wall surface. Wanted is an estimate of the time when the difference between outer surface temperature _T_<sub>wal,out</sub> and liquid temperature _T_<sub>in</sub> is less a given limit. 
 
 #### Modeling
 
