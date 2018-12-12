@@ -97,8 +97,8 @@ Defines a parameter with:
 
 #### 2.2 Class Property
 
-Adds temperature and pressure Parameter to a Parameter and provides call of
-Property value as function of temperature, pressure etc.
+Adds temperature and pressure _Parameter_ to a _Parameter_ object and provides call of
+actual value as function of temperature, pressure etc.
 
     class Property(Parameter):
         def __init__(self, identifier='Property', ... )
