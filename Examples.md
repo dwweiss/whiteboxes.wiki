@@ -98,7 +98,7 @@ At outer surface:
 
 #### Analysis
 
-The parameter settings are given in [example_heat_pipe1d.py](https://github.com/dwweiss/coloredlids/edit/master/coloredlids/heat/example_heat_pipe1d.py#L175).
+The parameter settings are given in [example_heat_pipe1d.py](https://github.com/dwweiss/coloredlids/blob/master/coloredlids/heat/example_heat_pipe1d.py#L175).
 
 ![](/dwweiss/coloredlids/blob/master/coloredlids/heat/effectOfSpaceStepSizeOnResponseTime.png)
 
