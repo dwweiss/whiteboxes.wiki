@@ -89,7 +89,7 @@ Defines a parameter with:
 - range (operational and certified values),
 - identifiers (raw string and and latex version),
 - accuracy (absolute, relative to reading '%', rel. to full scale '%FS'),
-- repeatability,
+- repeatability (absolute, rel. to full scale '%FS'),
 - sampling rate,
 - rate-of-change (d(Parameter)/dt)
 
