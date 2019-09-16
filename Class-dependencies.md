@@ -12,7 +12,7 @@
 
 An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-dependency). All modules contain example code.
 
-- Module _plotarrays_ in the _grayboxes_ main path is only required for executing the examples implemented in the test part of the modules. 
+- Module _plot_ in the _grayboxes_ main path is only required for executing the examples implemented in the test part of the modules. 
 
 - The functionality for parallel execution of method _Model.predict()_ is isolated in module _parallel_. 
 
@@ -126,8 +126,8 @@ actual value as function of temperature, pressure etc.
        -----------------------   |  |  |
       |               -----------   |   -----------------
       |               |             |           |        |         
-    FerrousMetal    NonMetal       Liquids     Gases    Mixtures
-    NonFerrousMetal  ^              ^           ^        ^
+    Ferrous        NonMetal       Liquids     Gases    Mixtures
+    NonFerrous        ^              ^           ^        ^
       ^               |             |           |        |
       |- Copper       |- R4_230NA   |- Water    |-Air    |
       |- AISI304      :             |- Diesel   :        :
@@ -142,8 +142,8 @@ actual value as function of temperature, pressure etc.
                 |
              ======
              Matter  <==composition== [Air, Copper, Diesel, ..., Water]
-             ======                    (all children of: FerrousMetal, 
-                                       NonFerrousMetal, NonMetal, 
+             ======                    (all children of: Ferrous, 
+                                       NonFerrous, NonMetal, 
                                        Liquid, Gas and Mixture) 
 
 ###### Figure 3 : Class dependency
