@@ -82,12 +82,14 @@ An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-d
 #### 2.1 Class Parameter
 
 Defines a parameter with:
+- identifier (raw string and and latex version),
 - actual value,
 - reference value,
 - absolute/relative flag,
 - unit,
-- range (operational and certified values),
-- identifiers (raw string and and latex version),
+- operational range,
+- tolerated range,
+- expected range,
 - accuracy (absolute, relative to reading '%', rel. to full scale '%FS'),
 - repeatability (absolute, rel. to full scale '%FS'),
 - sampling rate,
@@ -137,9 +139,6 @@ actual value as function of temperature, pressure etc.
     Convenience class:
     --------------------------------------------------------------------------
 
-              Base
-                ^
-                |
              ======
              Matter  <==composition== [Air, Copper, Diesel, ..., Water]
              ======                    (all children of: Ferrous, 
