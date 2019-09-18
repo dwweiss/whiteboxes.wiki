@@ -112,7 +112,7 @@ actual value as function of temperature, pressure etc.
 
 #### 2.3 Class Matter 
 
-    Metal, NonMetal, Liquid, Gas and Mixture:
+    Modules: ferrous, nonferrous, nonmetals, liquids, gases
     -----------------------------------------------------------------------
     
                                Parameter
@@ -128,8 +128,8 @@ actual value as function of temperature, pressure etc.
        -----------------------   |  |  |
       |               -----------   |   -----------------
       |               |             |           |        |         
-    Ferrous        NonMetal       Liquids     Gases    Mixtures
-    NonFerrous        ^              ^           ^        ^
+    ferrous        nonmetal       liquids     gases    Mixtures
+    nonferrous        ^              ^           ^        ^
       ^               |             |           |        |
       |- Copper       |- R4_230NA   |- Water    |-Air    |
       |- AISI304      :             |- Diesel   :        :
@@ -141,7 +141,7 @@ actual value as function of temperature, pressure etc.
 
              ======
              Matter  <==composition== [Air, Copper, Diesel, ..., Water]
-             ======                    (all children of: Ferrous, 
+             ======                    (all children of classes: Ferrous, 
                                        NonFerrous, NonMetal, 
                                        Liquid, Gas and Mixture) 
 
