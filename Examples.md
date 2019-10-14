@@ -9,9 +9,9 @@
 ## Transient heat transfer in pipe wall
 
 This example demonstrates the 
-1. Use of the grayboxes.base._Base_ class
-2. Discretization of a 1D transient heat conduction problem with Robin boundary conditions without a heat source
-3. Finding the minimum number of grid points ensuring grid-independence of the numerical solution
+<!-- 1. Use of the grayboxes.base._Base_ class -->
+1. Discretization of a 1D transient heat conduction problem with Robin boundary conditions without a heat source
+2. Finding the minimum number of grid points ensuring grid-independence of the numerical solution
 
 #### Problem
 
