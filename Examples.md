@@ -108,7 +108,7 @@ The parameter settings are given in [example_heat_pipe1d.py](https://github.com/
 
 ![](/dwweiss/coloredlids/blob/master/coloredlids/heat/transientTemperatureTin100Tout20v10alphaOut5DT0.1Nx512.png)
 
-###### Figure PW.2: Transient temperature (&alpha;<sub>out</sub>=5 W/(m<sup>2</sup>K), _N_,sub>x</sub>=512) 
+###### Figure PW.2: Transient temperature (&alpha;<sub>out</sub>=5 W/(m<sup>2</sup>K), _N_<sub>x</sub>=512) 
 
 #### Conclusion
 
