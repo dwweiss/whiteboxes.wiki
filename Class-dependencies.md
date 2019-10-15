@@ -14,7 +14,7 @@ An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-d
 
 - Module _plot_ in the _grayboxes_ main path is only required for executing the examples implemented in the test part of the modules. 
 
-- The functionality for parallel execution of method _Model.predict()_ is isolated in module _parallel_. 
+- The functionality for parallel execution of method _Model.predict_() is isolated in module _parallel_. 
 
 <br>
 
