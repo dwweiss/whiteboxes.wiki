@@ -9,7 +9,7 @@ Models of heat transfer, fluid flow and structural mechanics
 
 ### Abstract
 
-This package provides tools for the extension of the [_grayboxes_](https://github.com/dwweiss/grayBoxes/wiki) package with user-defined theoretical submodels _f_(_x_).  Usually an instance of class _Base_, _Loop_ or _Move_ will serve as the parent class for defining of _f_(_x_).  Complex theoretical functions can be structured by implementation as a tree of submodels which are connected in [follower/cooperator](github.com/dwweiss/grayboxes/wiki/A.-Model-distribution#2-followers-versus-cooperators) relationships, see [Fig. 1](#figure-1-gray-box-model-comprising-theoretical-and-empirical-submodels). 
+This package provides tools for the extension of the [_grayboxes_](https://github.com/dwweiss/grayBoxes/wiki) package with user-defined theoretical submodels _f_(_x_).  Usually an instance of class _Base_, _Loop_ or _Move_ will serve as the parent class for defining of _f_(_x_).  Complex theoretical functions can be structured by implementation as a tree of submodels which are connected in [follower/cooperator](https://github.com/dwweiss/grayboxes/wiki/A.-Model-distribution#2-followers-versus-cooperators) relationships, see [Fig. 1](#figure-1-gray-box-model-comprising-theoretical-and-empirical-submodels). 
 
 <br>
 
