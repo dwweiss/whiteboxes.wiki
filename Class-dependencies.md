@@ -115,7 +115,7 @@ actual value as function of temperature, pressure etc.
     Modules: ferrous, nonferrous, nonmetals, liquids, gases
     -----------------------------------------------------------------------
     
-                               Parameter
+                               Parameter  <==composition== Range
                                    ^
                                    |
                                 Property  <==composition== Parameter
