@@ -9,12 +9,10 @@ Models of heat transfer, fluid flow and structural mechanics
 
 ### Abstract
 
-This package extends the [_grayboxes_](https://github.com/dwweiss/grayBoxes/wiki) package by providing theoretical submodels _f_(_x_). Complexer functions _f_(_x_) are often implemented as a tree of theoretical submodels. Usually an instance of class _Base_, _Loop_ or _Move_ will serve as the tree root.
-
-The lid color of the submodels in [Fig. 1](#figure-1-gray-box-model-comprising-coloredlid-based-theoretical-submodels) indicates the functionality of theoretical submodels for simulating  <font color="red">heat transfer</font>, <font color="blue">fluid flow</font>, <font color="green">mass transfer</font> and <font color="yellow">structural mechanics</font>.
+This package provides tools for the extension of the [_grayboxes_](https://github.com/dwweiss/grayBoxes/wiki) package with user-defined theoretical submodels _f_(_x_).  Usually an instance of class _Base_, _Loop_ or _Move_ will serve as the parent class for defining of _f_(_x_).  Complex theoretical functions can be structured by implementation as a tree of submodels which are connected in [follower/cooperator](github.com/dwweiss/grayboxes/wiki/A.-Model-distribution#2-followers-versus-cooperators) relationships, see [Fig. 1](#figure-1-gray-box-model-comprising-theoretical-and-empirical-submodels). 
 
 <br>
 
 ![](/dwweiss/coloredlids/blob/master/doc/fig/colored_boxes_top.png)
 
-##### Figure 1: Gray box model comprising _coloredlid_ based theoretical submodels
+##### Figure 1: Gray box model comprising theoretical and empirical submodels
