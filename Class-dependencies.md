@@ -3,16 +3,17 @@
   - [1.1 Models](#11-models)
   - [1.2 Operations](#12-operations)
 - [2 Properties and matter](#2-properties-and-matter)
-  - [2.1 Class Parameter](#21-class-parameter)
-  - [2.2 Class Property](#22-class-property)
-  - [2.3 Class Matter](#23-class-matter)
+  - [2.1 Class Range](#21-class-range)
+  - [2.2 Class Parameter](#22-class-parameter)
+  - [2.3 Class Property](#23-class-property)
+  - [2.4 Class Matter](#24-class-matter)
 ***
 
 ### 1 Core (from [grayboxes](/dwweiss/grayboxes/wiki))
 
-An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-dependency). All modules contain example code.
+An overview of the core class dependency is given in [Fig. 1](#figure-1--class-dependency).
 
-- Module _plot_ in the _grayboxes_ main path is only required for executing the examples in the _tests_ folder. 
+- Module _plot_ in the _grayboxes_ main path is only required for executing the examples in the _test_ folder. 
 
 - The functionality for parallel execution of method _Model.predict_() is isolated in module _parallel_. 
 
@@ -79,9 +80,41 @@ An overwiew of the core class dependency is given in [Fig. 1](#figure-1--class-d
 
 ### 2 Properties and matter
 
-#### 2.1 Class Parameter
+Properties of matter etc are based on 
+- [Ranges](#21-class-range) between lower and upper bound
+- [Parameters](#22-class-parameter) comprising values, references and multiple ranges 
+- [Properties](#23-class-property) comprising the range of a generic variable dependent on a temperature range, a pressure range and a spare variable range
+- a generic matter class holding generic properties of matter
 
-Defines a parameter with:
+
+#### 2.1 Class range
+
+Defines a range [*lo*, *up*] with a distribution *distr* out of (*'gauss', 'continous'*). The class simulates data according to *distr* within the range [*lo*, *up*]. Argument *size* of *simulate*() can be any size valid for Numpy arrays.
+ 
+
+    
+                              y ^    simulate():
+                                |
+         up  -----   - - - - -  7.   x    x     
+          ^  | R |              |      x      x    x
+          |  | a |              |          x    x 
+          |  | n |              |            x    x
+          |  | g |              |        x       x  x
+          v  | e |              |   x       x
+         lo  -----   - - - - -  3.             x 
+                                |
+                                ---------------------> x
+
+
+        rng = Range(lo=3., up=7., distr='gauss')        
+        y = rng.simulate(size=15)
+
+###### Figure 2 : Range class
+
+
+#### 2.2 Class Parameter
+
+Defines a parameter with ranges based on *Range*:
 - identifier (raw string and and latex version),
 - actual value,
 - reference value,
@@ -90,14 +123,50 @@ Defines a parameter with:
 - operational range,
 - tolerated range,
 - expected range,
-- accuracy (absolute, relative to reading '%', rel. to full scale '%FS'),
-- repeatability (absolute, rel. to full scale '%FS'),
+- accuracy (absolute, relative to reading '%', or relative to full scale '%FS'),
+- repeatability (absolute or relative to full scale '%FS'),
 - sampling rate,
 - rate-of-change (d(Parameter)/dt)
 
+The ranges are differentiated into 
+- ranges related to errors (difference between value and reference), see left-hand side of [Fig.4](#figure-4--parameter-class-with-ranges)
+- ranges related to values, see right-hand side of [Fig.4](#figure-4--parameter-class-with-ranges)
+
+                            identifier [unit] 
+                                  ^    
+                                  |
+      <-- error related ranges--> | <--- VAL related ranges ---->
+          (VAL<->REF relation)    |     (no relation to REF) 
+      --------------------------- | -----------------------------
+        ('expected', 'tolerated') | ('calibrated', 'operational')
+                                  |
+                                  |------------------
+                                  |                ^
+                                  |------------    |
+             ........             |          ^     | 
+              ^                   |          |     | 
+              :    .............. X VAL .... | c   | o
+              t     ^             |          | a   | p
+              o     : diff.                  | l   | e
+              l     : between     |          | i   | r
+              r     : val         |          | b   | a
+              a     : and         |          | r   | t
+              t     : ref         |          | a   | i
+              e     v             |          | t   | o
+              d    .......... REF o          | e   | n
+              :                   |          v d   | a 
+              :                   |------------    | l
+              v                   |                |  
+             .........            |                |  
+                                  |                v
+                                  |------------------
+                                  |
+
+###### Figure 4 : Parameter class with ranges
+
 <br>
 
-#### 2.2 Class Property
+#### 2.3 Class Property
 
 Adds temperature and pressure _Parameter_ to a _Parameter_ object and provides call of
 actual value as function of temperature, pressure etc.
@@ -110,7 +179,7 @@ actual value as function of temperature, pressure etc.
 
 <br>
 
-#### 2.3 Class Matter 
+#### 2.4 Class Matter 
 
     Modules: ferrous, nonferrous, nonmetals, liquids, gases
     -----------------------------------------------------------------------
@@ -141,11 +210,11 @@ actual value as function of temperature, pressure etc.
 
              ======
              Matter  <==composition== [Air, Copper, Diesel, ..., Water]
-             ======                    (all children of classes: Ferrous, 
-                                       NonFerrous, NonMetal, 
-                                       Liquid, Gas and Mixture) 
+             ======                    (children of classes:  
+                                        Ferrous, NonFerrous, NonMetal, 
+                                        Liquid, Gas and Mixture) 
 
-###### Figure 3 : Class dependency
+###### Figure 5 : Class dependency
 
 
 <div align="right"><a href="Home">Home</a></div>
