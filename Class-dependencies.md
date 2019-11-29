@@ -81,7 +81,7 @@ An overview of the core class dependency is given in [Fig. 1](#figure-1--class-d
 ### 2 Properties and matter
 
 Properties of matter etc are based on 
-- [Ranges](#21-class-range) between lower and upper bound
+- [Ranges](#21-class-range) between lower and upper bound, bounds can be absolute, relative to reading or relative to the full scale range  
 - [Parameters](#22-class-parameter) comprising values, references and multiple ranges 
 - [Properties](#23-class-property) comprising the range of a generic variable dependent on a temperature range, a pressure range and a spare variable range
 - a generic matter class holding generic properties of matter
@@ -147,7 +147,7 @@ The ranges are differentiated into
               ^                   |          |     | 
               :    .............. X VAL .... | c   | o
               t     ^             |          | a   | p
-              o     : diff.                  | l   | e
+              o     : diff.       |          | l   | e
               l     : between     |          | i   | r
               r     : val         |          | b   | a
               a     : and         |          | r   | t
