@@ -143,21 +143,21 @@ The ranges are differentiated into
                                   |------------------
                                   |                ^
                                   |------------    |
-             ........             |          ^     | 
-              ^                   |          |     | 
-              :    .............. X VAL .... | c   | o
-              t     ^             |          | a   | p
-              o     : diff.       |          | l   | e
-              l     : between     |          | i   | r
-              r     : val         |          | b   | a
-              a     : and         |          | r   | t
-              t     : ref         |          | a   | i
-              e     v             |          | t   | o
-              d    .......... REF o          | e   | n
-              :                   |          v d   | a 
-              :                   |------------    | l
-              v                   |                |  
-             .........            |                |  
+           ........               |          ^     | 
+            ^     ............... X VAL ...  |     | 
+            :    e ^              |          | c   | o
+            t    x :              |          | a   | p
+            o    p :       diff.  |          | l   | e
+            l    e :     between  |          | i   | r
+            r    c :         val  |          | b   | a
+            a    t :         and  |          | r   | t
+            t    e :         ref  |          | a   | i
+            e    d v              |          | t   | o
+            d     ........... REF o          | e   | n
+            :                     |          v d   | a 
+            :                     |------------    | l
+            v                     |                |  
+            ........              |                |  
                                   |                v
                                   |------------------
                                   |
