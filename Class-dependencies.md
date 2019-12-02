@@ -147,11 +147,11 @@ The ranges are differentiated into
             ^     ............... X VAL ...  |     | 
             :    e ^              |          | c   | o
             t    x :              |          | a   | p
-            o    p :       diff.  |          | l   | e
+            o    p :       delta  |          | l   | e
             l    e :     between  |          | i   | r
-            r    c :         val  |          | b   | a
+            r    c :         VAL  |          | b   | a
             a    t :         and  |          | r   | t
-            t    e :         ref  |          | a   | i
+            t    e :         REF  |          | a   | i
             e    d v              |          | t   | o
             d     ........... REF o          | e   | n
             :                     |          v d   | a 
