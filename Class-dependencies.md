@@ -132,34 +132,34 @@ The ranges are differentiated into
 - ranges related to errors (difference between value and reference), see left-hand side of [Fig.4](#figure-4--parameter-class-with-ranges)
 - ranges related to values, see right-hand side of [Fig.4](#figure-4--parameter-class-with-ranges)
 
-                            identifier [unit] 
-                                  ^    
-                                  |
-      <-- error related ranges--> | <--- VAL related ranges ---->
-          (VAL<->REF relation)    |     (no relation to REF) 
-      --------------------------- | -----------------------------
-        ('expected', 'tolerated') | ('calibrated', 'operational')
-                                  |
-                                  |------------------
-                                  |                ^
-                                  |------------    |
-           .............          |          ^     | 
-            ^    ................ X VAL ...  |     | 
-            :    e ^              |          | c   | o
-            t    x :              |          | a   | p
-            o    p :       delta  |          | l   | e
-            l    e :     between  |          | i   | r
-            r    c :         VAL  |          | b   | a
-            a    t :         and  |          | r   | t
-            t    e :         REF  |          | a   | i
-            e    d v              |          | t   | o
-            d    ............ REF o          | e   | n
-            :                     |          v d   | a 
-            v                     |------------    | l
-            ............          |                |  
-                                  |                v
-                                  |------------------
-                                  |
+                             identifier [unit] 
+                                   ^    
+                                   |
+       <-- error related ranges--> | <--- VAL related ranges ---->
+           (VAL<->REF relation)    |     (no relation to REF) 
+       --------------------------- | -----------------------------
+         ('expected', 'tolerated') | ('calibrated', 'operational')
+                                   |
+                                   | -----------------
+                                   |                ^
+                                   | -----------    |
+           ....................... |          ^     | 
+            ^   .................. |          |     | 
+            :    e ^               |          | c   | o
+            t    x :          ~~~~ * VAL      | a   | p
+            o    p :     delta ^   |          | l   | e
+            l    e :   between :   |          | i   | r
+            r    c :   VAL and :   |          | b   | a
+            a    t :       REF v   |          | r   | t
+            t    e :          ~~~~ o          | a   | i
+            e    d v               |          | t   | o
+            d   .................. |          | e   | n
+            :                      |          v d   | a 
+            v                      | -----------    | l
+           ....................... |                |  
+                                   |                v
+                                   | -----------------
+                                   |
 
 ###### Figure 4 : Parameter class with ranges
 
