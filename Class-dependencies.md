@@ -111,6 +111,8 @@ Defines a range [*lo*, *up*] with a distribution *distr* out of (*'gauss', 'cont
 
 ###### Figure 2 : Range class
 
+The functions *in_range*(*x*, *range*) and *in_range_full_scale*(*x*, *range*, *full_scale_range*) of Module [range](https://github.com/dwweiss/coloredlids/blob/master/coloredlids/property/range.py) return *False* if *x* is out of range. *x*. The bounds of *range* are given as absolute values or as percentages relative to *full_scal_range*.  
+
 
 #### 2.2 Class Parameter
 
@@ -128,9 +130,17 @@ Defines a parameter with ranges based on *Range*:
 - sampling rate,
 - rate-of-change (d(Parameter)/dt)
 
-The ranges are differentiated into 
-- ranges related to errors (difference between value and reference), see left-hand side of [Fig.4](#figure-4--parameter-class-with-ranges)
-- ranges related to values, see right-hand side of [Fig.4](#figure-4--parameter-class-with-ranges)
+The ranges are differentiated into ranges ralated to 
+1. a difference (e.g. delta between value *Parameter.val* and reference *Parameter.ref*), see left-hand side of [Fig.4](#figure-4--parameter-class-with-ranges) or to 
+2. a value *Parameter.val*, see right-hand side of [Fig.4](#figure-4--parameter-class-with-ranges) 
+
+and into ranges with bounds 
+
+- which are absolute, defined as scalars (e.g. range: [-0.12, 0.34) or as percentages relative to a given full-scale range (e.g. ['-1%FS','2%FS'] of full-scale range [-12, 34] &rarr; range:[-0.12, 0.68]) or
+ - relative to the value of *Parameter.val* (e.g. '-1%')
+<br>
+<br>
+ 
 
                              identifier [unit] 
                                    ^    
