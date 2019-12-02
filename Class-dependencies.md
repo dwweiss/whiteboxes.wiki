@@ -155,8 +155,7 @@ The ranges are differentiated into
             e    d v              |          | t   | o
             d    ............ REF o          | e   | n
             :                     |          v d   | a 
-            :                     |------------    | l
-            v                     |                |  
+            v                     |------------    | l
             ............          |                |  
                                   |                v
                                   |------------------
