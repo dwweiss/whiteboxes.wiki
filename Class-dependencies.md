@@ -103,7 +103,7 @@ Defines a range [*lo*, *up*] with a distribution *distr* out of (*'gauss', 'cont
           v  | e |              |   x       x
          lo  -----   - - - - -  3.             x 
                                 |
-                                ---------------------> x
+                                ---------------------> t
 
 
         rng = Range(lo=3., up=7., distr='gauss')        
