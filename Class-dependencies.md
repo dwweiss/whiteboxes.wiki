@@ -143,8 +143,8 @@ The ranges are differentiated into
                                   |------------------
                                   |                ^
                                   |------------    |
-           ........               |          ^     | 
-            ^     ............... X VAL ...  |     | 
+           .............          |          ^     | 
+            ^    ................ X VAL ...  |     | 
             :    e ^              |          | c   | o
             t    x :              |          | a   | p
             o    p :       delta  |          | l   | e
@@ -153,11 +153,11 @@ The ranges are differentiated into
             a    t :         and  |          | r   | t
             t    e :         REF  |          | a   | i
             e    d v              |          | t   | o
-            d     ........... REF o          | e   | n
+            d    ............ REF o          | e   | n
             :                     |          v d   | a 
             :                     |------------    | l
             v                     |                |  
-            ........              |                |  
+            ............          |                |  
                                   |                v
                                   |------------------
                                   |
