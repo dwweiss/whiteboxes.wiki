@@ -202,7 +202,7 @@ actual value as function of temperature, pressure etc.
                                 Property  <==composition== Parameter
                                    ^
                                    |
-                                 Generic
+                                 Matter
                               ^  ^  ^  ^  ^
                               |  |  |  |  |
                               |  |  |  |  |
