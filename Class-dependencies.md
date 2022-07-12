@@ -210,7 +210,7 @@ actual value as function of temperature, pressure etc.
       |               -----------   |   -----------------
       |               |             |           |        |         
     ferrous        nonmetal       liquids     gases    Mixtures
-    nonferrous        ^              ^           ^        ^
+    nonferrous        ^             ^           ^        ^
       ^               |             |           |        |
       |- Copper       |- R4_230NA   |- Water    |-Air    |
       |- AISI304      :             |- Diesel   :        :
