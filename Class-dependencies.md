@@ -219,7 +219,7 @@ actual value as function of temperature, pressure etc.
           |  |            |            |           |         |   
     ferrous  nonferrous   |            |           |       mixture 
       ^           ^       |            |           |         ^
-      |- AISI304  |- Cu   |- R4_230NA  |- Water    |-H2      |-air
+      |- AISI304  |- Cu   |- R4_230NA  |- Water    |-H2      |-humid air
       |- Fe       |- Al   :            |- Diesel   |-CO2     |-dry air
       :           :                    :           :         :
        
