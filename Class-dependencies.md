@@ -197,24 +197,31 @@ actual value as function of temperature, pressure etc.
     -----------------------------------------------------------------------
     
                                Parameter  <==composition== Range
-                                   ^
-                                   |
+                                  ^
+                                  |
                                 Property  <==composition== Parameter
-                                   ^
-                                   |
-                                 Matter
-                              ^  ^  ^  ^  ^
-                              |  |  |  |  |
-                              |  |  |  |  |
-       -----------------------   |  |  |
-      |               -----------   |   -----------------
-      |               |             |           |        |         
-    ferrous        nonmetal       liquids     gases    Mixtures
-    nonferrous        ^             ^           ^        ^
-      ^               |             |           |        |
-      |- Copper       |- R4_230NA   |- Water    |-Air    |
-      |- AISI304      :             |- Diesel   :        :
-      :               :             :           :        :
+                                  ^
+                                  |
+                                Matter
+                                 ^  ^  
+                                 |  |
+                    -------------    --------
+                   |                         |
+                 Solid                     Fluid
+                  ^  ^                      ^  ^
+                  |  |                      |  |
+            ------    ---               ----    ----
+           |             |             |            |                         
+         metal         nonmetal      liquid        gas    
+          ^  ^            ^            ^           ^ ^
+          |  |            |            |           | |        
+          |  |            |            |           |  -------   
+          |  |            |            |           |         |   
+    ferrous  nonferrous   |            |           |       mixture 
+      ^           ^       |            |           |         ^
+      |- AISI304  |- Cu   |- R4_230NA  |- Water    |-H2      |-air
+      |- Fe       |- Al   :            |- Diesel   |-CO2     |-dry air
+      :           :                    :           :         :
        
 
     Convenience class:
