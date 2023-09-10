@@ -83,7 +83,7 @@ Properties of matter etc are based on
 - [Ranges](#21-class-range) between lower and upper bound, bounds can be absolute, relative to reading or relative to the full scale range  
 - [Parameters](#22-class-parameter) comprising values, references and multiple ranges 
 - [Properties](#23-class-property) comprising the range of a generic variable dependent on a temperature range, a pressure range and a spare variable range
-- a generic matter class holding generic properties of matter
+- a generic [Matter](#24-class-matter) class holding generic properties of matter
 
 
 #### 2.1 Class Range
