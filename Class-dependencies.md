@@ -88,7 +88,7 @@ Properties of matter etc are based on
 
 #### 2.1 Class Range
 
-Defines a range [*lo*, *up*] with a distribution *distr* out of (*'gauss', 'continous'*). The class simulates data according to *distr* within the range [*lo*, *up*]. Argument *size* of *simulate*() can be any size valid for Numpy arrays.
+Defines a range [*lo*, *up*] with a distribution *distr* out of (*'gauss', 'continous'*). The class simulates data according to *distr* within the range [*lo*, *up*]. Argument *size* of *Range.simulate*() can be any size valid for Numpy arrays.
  
 
     
